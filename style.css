@@ -1,0 +1,80 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: black;
+    color: #adff2f;
+}
+
+.container{
+ width: 100vw;
+ height: 100vh;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ gap: 1rem;
+
+}
+
+.input{
+    border: solid #adff2f ;
+    border-radius: 8px;
+    background-color: transparent;
+    color: #adff2f;
+    padding: 8px;
+
+
+
+}
+
+.btn{
+    padding: 8px 16px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    color: greenyellow;
+    background-color: transparent;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    &:hover{
+        background-color: greenyellow;
+        color: black;
+        
+    }
+}
+
+#listaTarefas{
+
+    padding: 0;
+    list-style: none;
+    border-bottom: solid greenyellow;
+
+    li{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        
+
+        .btn-remover{
+            background-color: red;
+            border-radius: 8px;
+            font-weight: 500;
+            padding: 4px;
+        }
+
+        .btn-editar{
+            background-color: #f5f5dc;
+            border-radius: 8px;
+            font-weight: 500;
+            padding: 4px;
+        }
+    }
+}
